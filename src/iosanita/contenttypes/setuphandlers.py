@@ -1,10 +1,12 @@
 # -*- coding: utf-8 -*-
 from collective.taxonomy.interfaces import ITaxonomy
+from iosanita.contenttypes.upgrades.v1010 import upgrade as upgrade_1010
 from plone import api
 from Products.CMFPlone.interfaces import INonInstallable
 from redturtle.bandi.interfaces.settings import IBandoSettings
 from zope.component import getUtilitiesFor
 from zope.interface import implementer
+
 
 import logging
 
@@ -59,6 +61,10 @@ def post_install(context):
 
     # setup bandi
     setup_bandi()
+
+    # fix behavior image preview
+    portal_setup = api.portal.get_tool(name="portal_setup")
+    upgrade_1010(portal_setup)
 
 
 def setup_bandi():

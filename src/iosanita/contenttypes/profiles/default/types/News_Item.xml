@@ -24,9 +24,10 @@
     <element value="collective.taxonomy.generated.tipologia_notizia" />
     <element value="collective.taxonomy.generated.parliamo_di" />
     <element value="iosanita.contenttypes.behavior.news" />
-
+    <element value="volto.preview_image" />
     <!-- remove unused behaviors -->
     <element remove="True" value="volto.blocks"/>
+    <element remove="True" value="volto.preview_image_link"/>
 
   </property>
 

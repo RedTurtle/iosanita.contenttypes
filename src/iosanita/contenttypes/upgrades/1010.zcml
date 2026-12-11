@@ -1,0 +1,21 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:gs="http://namespaces.zope.org/genericsetup"
+    >
+
+
+  <gs:upgradeSteps
+      profile="iosanita.contenttypes:default"
+      source="1009"
+      destination="1010"
+      >
+
+    <gs:upgradeStep
+        title="Replace volto.preview_image_link behavior with volto.preview_image"
+        description=""
+        handler=".v1010.upgrade"
+        />
+
+  </gs:upgradeSteps>
+
+</configure>
