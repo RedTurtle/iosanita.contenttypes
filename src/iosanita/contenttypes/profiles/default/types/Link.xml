@@ -8,6 +8,7 @@
   <property name="behaviors" purge="False">
     <element value="collective.taxonomy.generated.parliamo_di" />
     <element value="plone.leadimage" />
-    <element value="volto.preview_image" />
+    <!-- remove unused behaviors -->
+    <element remove="True" value="volto.preview_image_link"/>
   </property>
 </object>

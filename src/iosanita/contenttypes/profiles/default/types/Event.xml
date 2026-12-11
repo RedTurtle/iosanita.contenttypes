@@ -22,9 +22,9 @@
     <element value="iosanita.contenttypes.behavior.evento" />
     <element value="iosanita.contenttypes.behavior.dove" />
     <element value="iosanita.contenttypes.behavior.contatti" />
-    <element value="iosanita.contenttypes.behavior.ulteriori_informazioni" />
     <element value="collective.taxonomy.generated.tipologia_evento" />
     <element value="collective.taxonomy.generated.parliamo_di" />
+    <element value="volto.preview_image" />
     <!-- remove unused behaviors -->
     <element remove="True" value="plone.eventlocation"/>
     <element remove="True" value="plone.eventattendees"/>
@@ -33,5 +33,6 @@
     <element remove="True" value="collective.venue.behaviors.IOrganizer"/>
     <element remove="True" value="volto.blocks"/>
     <element remove="True" value="plone.relateditems"/>
+    <element remove="True" value="volto.preview_image_link"/>
   </property>
 </object>

@@ -10,6 +10,8 @@ Changelog
 - CI: sbloccati i test su Plone 6.1 (setuptools non più sbloccato in ``test_plone61.cfg``,
   aggiunto ``horse-with-no-namespace``) e workflow Bandit su ``ubuntu-24.04``.
   [fedevancin]
+- Removed volto.preview_image_link added volto.preview_image where needed.
+  [daniele]
 
 
 1.0.12 (2026-06-12)
